@@ -38,22 +38,22 @@ Total: **324,025** lines of code across **2073** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 31,538 · **Forks**: 3,086 · **Open issues**: 707 · **Contributors**: 278
+- **Stars**: 31,561 · **Forks**: 3,091 · **Open issues**: 707 · **Contributors**: 278
 
 ## Totals (cumulative)
 
-- **Releases**: 117 · **Merged PRs**: 1426 · **Open PRs**: 248 · **Closed issues**: 588 · **Open issues**: 119 · **Commits**: 1688
+- **Releases**: 117 · **Merged PRs**: 1426 · **Open PRs**: 251 · **Closed issues**: 588 · **Open issues**: 119 · **Commits**: 1688
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 16 | 56 | 6 | 34 | 15 |
-| last60d | 2026-10-02 | 4 | 91 | 93 | 45 | 44 | 95 |
-| 90d | 2026-09-02 | 4 | 96 | 119 | 71 | 54 | 96 |
-| last180d | 2026-06-04 | 11 | 346 | 211 | 179 | 99 | 339 |
-| 360d | 2025-12-06 | 100 | 1426 | 248 | 588 | 119 | 1673 |
-| last720d | 2024-12-11 | 100 | 1426 | 248 | 588 | 119 | 1688 |
+| 30d | 2026-11-02 | 1 | 14 | 58 | 5 | 32 | 15 |
+| last60d | 2026-10-03 | 4 | 91 | 96 | 44 | 44 | 95 |
+| 90d | 2026-09-03 | 4 | 96 | 122 | 70 | 54 | 96 |
+| last180d | 2026-06-05 | 11 | 340 | 214 | 178 | 99 | 339 |
+| 360d | 2025-12-07 | 100 | 1426 | 251 | 588 | 119 | 1673 |
+| last720d | 2024-12-12 | 100 | 1426 | 251 | 588 | 119 | 1688 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for OpenCLI lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:23:07Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:18:54Z._
