@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Make Any Website into CLI & Use your logged-in browser by AI agent. 
+Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 
 [![x-cmd/install — OpenCLI Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/OpenCLI.svg)](https://x-cmd.com/install/OpenCLI)
 
@@ -14,13 +14,13 @@ x install OpenCLI
 
 ## Code insight
 
-Total: **324,025** lines of code across **2073** files in the top 5 languages.
+Total: **328,806** lines of code across **2083** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 210,394 | 9,809 | 11,806 | 1772 |
-| Json | 59,768 | 0 | 0 | 19 |
-| TypeScript | 51,873 | 4,640 | 6,404 | 264 |
+| JavaScript | 213,369 | 9,883 | 12,037 | 1777 |
+| Json | 59,823 | 0 | 0 | 19 |
+| TypeScript | 53,624 | 4,715 | 6,574 | 269 |
 | Html | 1,920 | 38 | 187 | 14 |
 | Sh | 70 | 20 | 11 | 4 |
 
@@ -33,27 +33,27 @@ Total: **324,025** lines of code across **2073** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.3` (2026-11-07)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 31,806 · **Forks**: 3,122 · **Open issues**: 710 · **Contributors**: 278
+- **Stars**: 32,517 · **Forks**: 3,262 · **Open issues**: 716 · **Contributors**: 287
 
 ## Totals (cumulative)
 
-- **Releases**: 117 · **Merged PRs**: 1427 · **Open PRs**: 256 · **Closed issues**: 589 · **Open issues**: 121 · **Commits**: 1689
+- **Releases**: 117 · **Merged PRs**: 1451 · **Open PRs**: 256 · **Closed issues**: 608 · **Open issues**: 108 · **Commits**: 1713
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 2 | 62 | 6 | 32 | 0 |
-| last60d | 2026-10-07 | 4 | 92 | 100 | 46 | 43 | 0 |
-| 90d | 2026-09-07 | 4 | 93 | 122 | 74 | 53 | 0 |
-| last180d | 2026-06-09 | 10 | 327 | 212 | 178 | 98 | 0 |
-| 360d | 2025-12-11 | 100 | 1427 | 256 | 589 | 121 | 0 |
-| last720d | 2024-12-16 | 100 | 1427 | 256 | 589 | 121 | 1689 |
+| 30d | 2026-11-08 | 0 | 25 | 56 | 25 | 16 | 25 |
+| last60d | 2026-10-09 | 4 | 112 | 100 | 63 | 29 | 109 |
+| 90d | 2026-09-09 | 4 | 117 | 122 | 93 | 39 | 121 |
+| last180d | 2026-06-11 | 10 | 350 | 206 | 195 | 84 | 342 |
+| 360d | 2025-12-13 | 100 | 1451 | 256 | 608 | 108 | 1698 |
+| last720d | 2024-12-18 | 100 | 1451 | 256 | 608 | 108 | 1713 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for OpenCLI lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:05:44Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:24:00Z._
