@@ -1,0 +1,133 @@
+about:
+  description: "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
+  license: Apache-2.0
+  homepage: https://opencli.info/
+  head: b399110
+  archived: false
+  latestVersion: "v2.0.3"
+  latestRelease: "v2.0.3"
+  latestPrerelease: ""
+  collectedAt: 2026-12-09T12:37:58Z
+timeline:
+  created: 2026-03-14
+  lastCommit: 2026-12-09
+  lastVersion: 2026-11-07
+  lastRelease: 2026-11-07
+  lastPrerelease: 
+popularity:
+  star: 32990
+  watcher: 66
+  fork: 3308
+  release: 117
+  contributor: 287
+  pullRequest: 2187
+  issue: 718
+language:
+  JavaScript: 10065960
+  TypeScript: 2565760
+  HTML: 337007
+  Shell: 2566
+totalBytes: 12971293
+recent:
+  last30d:
+    since: 2026-11-09
+    release: 0
+    mergedPR: 26
+    openPR: 65
+    closedIssue: 24
+    openIssue: 18
+    commit: 26
+  last60d:
+    since: 2026-10-10
+    release: 4
+    mergedPR: 111
+    openPR: 108
+    closedIssue: 61
+    openIssue: 32
+    commit: 110
+  last90d:
+    since: 2026-09-10
+    release: 4
+    mergedPR: 118
+    openPR: 129
+    closedIssue: 92
+    openIssue: 39
+    commit: 122
+  last180d:
+    since: 2026-06-12
+    release: 10
+    mergedPR: 346
+    openPR: 209
+    closedIssue: 193
+    openIssue: 87
+    commit: 343
+  last360d:
+    since: 2025-12-14
+    release: 100
+    mergedPR: 1452
+    openPR: 264
+    closedIssue: 607
+    openIssue: 111
+    commit: 1699
+  last720d:
+    since: 2024-12-19
+    release: 100
+    mergedPR: 1452
+    openPR: 264
+    closedIssue: 607
+    openIssue: 111
+    commit: 1714
+total:
+  release: 117
+  mergedPR: 1452
+  openPR: 264
+  closedIssue: 607
+  openIssue: 111
+  commit: 1714
+---
+path: /home/runner/.x-repo/github.com/jackwener/OpenCLI
+collectedAt: 2026-12-09T12:38:03Z
+loc:
+  JavaScript:
+    code: 213394
+    comments: 9883
+    blanks: 12041
+    files: 1777
+  Json:
+    code: 59823
+    comments: 0
+    blanks: 0
+    files: 19
+  TypeScript:
+    code: 53741
+    comments: 4722
+    blanks: 6590
+    files: 271
+  Html:
+    code: 1926
+    comments: 38
+    blanks: 187
+    files: 14
+  Sh:
+    code: 70
+    comments: 20
+    blanks: 11
+    files: 4
+  Markdown:
+    code: 0
+    comments: 14468
+    blanks: 5884
+    files: 262
+  Text:
+    code: 0
+    comments: 73
+    blanks: 37
+    files: 4
+total:
+  code: 332756
+  comments: 30534
+  blanks: 25833
+  files: 2351
+---
+
+---
