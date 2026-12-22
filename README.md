@@ -14,13 +14,13 @@ x install OpenCLI
 
 ## Code insight
 
-Total: **412,170** lines of code across **2334** files in the top 5 languages.
+Total: **432,103** lines of code across **2343** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 239,688 | 10,913 | 14,304 | 1927 |
-| Json | 85,576 | 0 | 0 | 44 |
-| TypeScript | 62,963 | 4,821 | 7,406 | 304 |
+| JavaScript | 242,173 | 10,915 | 14,322 | 1928 |
+| Json | 85,578 | 0 | 0 | 44 |
+| TypeScript | 80,409 | 4,973 | 8,582 | 312 |
 | Rust | 11,341 | 120 | 867 | 6 |
 | Tsx | 7,531 | 53 | 447 | 53 |
 
@@ -33,27 +33,27 @@ Total: **412,170** lines of code across **2334** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.1.0` (2026-12-09)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 33,669 · **Forks**: 3,276 · **Open issues**: 729 · **Contributors**: 400
+- **Stars**: 33,705 · **Forks**: 3,279 · **Open issues**: 729 · **Contributors**: 400
 
 ## Totals (cumulative)
 
-- **Releases**: 118 · **Merged PRs**: 1670 · **Open PRs**: 83 · **Closed issues**: 692 · **Open issues**: 37 · **Commits**: 1930
+- **Releases**: 118 · **Merged PRs**: 1671 · **Open PRs**: 87 · **Closed issues**: 692 · **Open issues**: 37 · **Commits**: 1931
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 150 | 3 | 35 | 3 | 242 |
-| last60d | 2026-10-22 | 2 | 223 | 3 | 76 | 6 | 269 |
-| 90d | 2026-09-22 | 5 | 294 | 3 | 120 | 10 | 337 |
-| last180d | 2026-06-24 | 10 | 508 | 38 | 250 | 21 | 525 |
-| 360d | 2025-12-26 | 100 | 1670 | 83 | 692 | 37 | 1917 |
-| last720d | 2024-12-31 | 100 | 1670 | 83 | 692 | 37 | 1930 |
+| 30d | 2026-11-22 | 1 | 149 | 7 | 35 | 3 | 243 |
+| last60d | 2026-10-23 | 2 | 219 | 7 | 72 | 6 | 270 |
+| 90d | 2026-09-23 | 5 | 294 | 7 | 120 | 10 | 338 |
+| last180d | 2026-06-25 | 10 | 508 | 41 | 249 | 21 | 526 |
+| 360d | 2025-12-27 | 100 | 1671 | 87 | 692 | 37 | 1918 |
+| last720d | 2025-01-01 | 100 | 1671 | 87 | 692 | 37 | 1931 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for OpenCLI lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:12:49Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:59:54Z._
