@@ -33,27 +33,27 @@ Total: **428,186** lines of code across **2327** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.2.0` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 33,731 · **Forks**: 3,283 · **Open issues**: 732 · **Contributors**: 401
+- **Stars**: 33,762 · **Forks**: 3,288 · **Open issues**: 738 · **Contributors**: 401
 
 ## Totals (cumulative)
 
-- **Releases**: 119 · **Merged PRs**: 1676 · **Open PRs**: 92 · **Closed issues**: 692 · **Open issues**: 40 · **Commits**: 1936
+- **Releases**: 119 · **Merged PRs**: 1677 · **Open PRs**: 104 · **Closed issues**: 692 · **Open issues**: 46 · **Commits**: 1937
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 151 | 14 | 35 | 8 | 247 |
-| last60d | 2026-10-24 | 3 | 222 | 14 | 71 | 10 | 274 |
-| 90d | 2026-09-24 | 6 | 298 | 14 | 121 | 14 | 342 |
-| last180d | 2026-06-26 | 11 | 512 | 45 | 249 | 25 | 530 |
-| 360d | 2025-12-28 | 100 | 1676 | 92 | 692 | 40 | 1922 |
-| last720d | 2025-01-02 | 100 | 1676 | 92 | 692 | 40 | 1936 |
+| 30d | 2026-11-24 | 2 | 150 | 27 | 34 | 14 | 249 |
+| last60d | 2026-10-25 | 3 | 223 | 27 | 71 | 16 | 276 |
+| 90d | 2026-09-25 | 6 | 298 | 27 | 117 | 20 | 344 |
+| last180d | 2026-06-27 | 11 | 505 | 57 | 249 | 31 | 532 |
+| 360d | 2025-12-29 | 100 | 1677 | 104 | 692 | 46 | 1924 |
+| last720d | 2025-01-03 | 100 | 1677 | 104 | 692 | 46 | 1937 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for OpenCLI lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:44:26Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:32:17Z._
